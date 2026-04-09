@@ -1,0 +1,288 @@
+/* ========================= */
+/* LAYOUT */
+/* ========================= */
+
+.sec6-outer {
+  width: 100%;
+  padding: 120px 0;
+  display: flex;
+  justify-content: center;
+  overflow: hidden; /* Prevent horizontal scroll from slider */
+}
+
+.sec6-container {
+  width: 90%;
+  max-width: 1250px;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+/* LEFT SIDE */
+.sec6-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* RIGHT SIDE */
+.sec6-right {
+  flex: 1.6;
+  min-width: 0;
+  width: 100%;
+  position: relative;
+  overflow: visible; /* Allows arrows to sit slightly outside */
+}
+
+/* ========================= */
+/* TEXT & BUTTONS */
+/* ========================= */
+
+.sec6-main-title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.sec6-subtext {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  max-width: 420px;
+}
+
+.sec6-btn-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.sec6-outline {
+  border: 1px solid #000;
+  padding: 12px 35px;
+  border-radius: 30px;
+  background: transparent;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sec6-black-btn {
+  width: fit-content;
+  background: #000;
+  color: #fff;
+  padding: 16px 28px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* CARD STYLING */
+/* ========================= */
+
+.sec6-card {
+  border: 1px solid #222;
+  border-radius: 16px;
+  padding: 20px;
+  background: #fff;
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 480px; /* Force height so 2 cards align */
+  box-sizing: border-box;
+}
+
+.sec6-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  border: 1px solid #000;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.sec6-actions {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 5;
+}
+
+.sec6-action {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sec6-img {
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  margin: 30px 0 15px;
+}
+
+.sec6-img img {
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.sec6-title {
+  font-size: 18px;
+  font-weight: 600;
+  min-height: 44px;
+  margin: 5px 0;
+}
+
+.sec6-weight {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.sec6-select {
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 4px 10px;
+  width: 90px;
+}
+
+.sec6-select select {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+}
+
+.sec6-rating {
+  margin: 15px 0;
+  color: #000;
+  font-size: 14px;
+}
+
+.sec6-footer {
+  margin-top: auto; /* Pushes price/button to bottom */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 15px;
+}
+
+.sec6-price {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.sec6-old {
+  font-size: 12px;
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.sec6-cart {
+  background: #000;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 25px;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* NAVIGATION ARROWS */
+/* ========================= */
+
+.sec6-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background: #000;
+  color: #fff;
+  border-radius: 8px;
+  border: none;
+  z-index: 10;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sec6-prev { left: -20px; }
+.sec6-next { right: -20px; }
+
+/* ========================= */
+/* TABLET (iPad Mini / 820px) */
+/* ========================= */
+
+@media (max-width: 820px) {
+  .sec6-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .sec6-left {
+    align-items: center;
+  }
+
+  .sec6-main-title {
+    font-size: 36px;
+  }
+
+  .sec6-subtext {
+    margin: 0 auto 20px;
+  }
+
+  .sec6-right {
+    width: 100%;
+  }
+
+  .sec6-card {
+    min-height: 420px;
+    padding: 15px;
+  }
+
+  .sec6-img { height: 140px; }
+  
+  .sec6-prev { left: 0px; }
+  .sec6-next { right: 0px; }
+}
+
+/* ========================= */
+/* MOBILE (360px) */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .sec6-main-title { font-size: 28px; }
+  
+  .sec6-btn-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .sec6-outline, .sec6-black-btn {
+    width: 100%;
+  }
+
+  .sec6-nav { display: none; } /* Hide arrows on tiny mobile */
+}

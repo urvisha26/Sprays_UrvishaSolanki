@@ -1,0 +1,253 @@
+/* ========================= */
+/* SECTION 10 - TESTIMONIALS */
+/* ========================= */
+
+.container-10 {
+  padding: 80px 10%;
+  background: #fff;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.main-title-10 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 50px;
+}
+
+.slider-outer-10 {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* SWIPER */
+.swiper-10 {
+  padding: 10px 0;
+  overflow: visible !important;
+}
+
+/* CARD */
+.card-10 {
+  display: flex;
+  align-items: center;
+  border: 1px solid #000;
+  border-radius: 15px;
+  padding: 25px;
+  background: #fff;
+  text-align: left;
+  gap: 20px;
+  height: auto; /* auto for responsive content */
+  min-height: 180px;
+  transition: 0.3s ease;
+}
+
+.card-10:hover {
+  transform: translateY(-5px);
+}
+
+.img-box-10 {
+  flex-shrink: 0;
+  width: 120px;
+  height: 150px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.product-img-10 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.info-box-10 {
+  flex: 1;
+}
+
+.rating-row-10 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card-heading-10 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 0; /* removed negative margin */
+}
+
+.stars-10 {
+  font-size: 14px;
+  color: #000;
+  margin-top: 0; /* removed negative margin */
+}
+
+.score-10 {
+  font-weight: 700;
+  margin-left: 5px;
+}
+
+.feedback-text-10 {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+  margin-top: 10px; /* adjusted for responsive */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-align: left;
+}
+
+.user-name-10 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 10px;
+  text-align: right;
+}
+
+.user-role-10 {
+  font-weight: 400;
+  color: #777;
+}
+
+/* NAV BUTTONS */
+.nav-arrow-10 {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  transition: 0.3s ease;
+}
+
+.nav-arrow-10:hover {
+  background: #333;
+}
+
+.prev-10 {
+  left: -30px;
+}
+
+.next-10 {
+  right: -30px;
+}
+
+/* ========================= */
+/* TABLET (820 × 1180) */
+/* ========================= */
+
+@media (max-width: 820px) {
+  .container-10 {
+    padding: 40px 20px;
+    overflow: hidden; /* Prevents horizontal scroll on the whole page */
+  }
+
+  .main-title-10 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .slider-outer-10 {
+    max-width: 100%;
+  }
+
+  /* Keep the card row-based or very compact column */
+  .card-10 {
+    flex-direction: column; /* Stack img over text to save horizontal space */
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    min-height: 320px; /* Ensure enough height for 2-column mobile */
+    gap: 10px;
+  }
+
+  .img-box-10 {
+    width: 100%; /* Make image box wider */
+    height: 120px;
+  }
+
+  .rating-row-10 {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .feedback-text-10 {
+    /* Limit text height so cards stay uniform in 2-column mode */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .user-name-10 {
+    text-align: center;
+    font-size: 13px;
+  }
+
+  /* Move arrows so they don't overlap the 2 narrow cards */
+  .prev-10 { left: -10px; }
+  .next-10 { right: -10px; }
+  .nav-arrow-10 {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+  }
+}
+/* ========================= */
+/* MOBILE (360 × 740) */
+/* ========================= */
+
+@media (max-width: 360px) {
+  .container-10 {
+    padding: 35px 15px;
+  }
+
+  .main-title-10 {
+    font-size: 22px;
+  }
+
+  .card-10 {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .img-box-10 {
+    width: 80px;
+    height: 110px;
+  }
+
+  .card-heading-10 {
+    font-size: 16px;
+  }
+
+  .feedback-text-10 {
+    font-size: 12px;
+    margin-top: 8px;
+  }
+
+  .user-name-10 {
+    font-size: 13px;
+  }
+
+  .nav-arrow-10 {
+    display: none; /* hide arrows on small mobile */
+  }
+}
+
+/* ========================= */
+/* GLOBAL FIXES */
+*, *::before, *::after {
+  box-sizing: border-box;
+}

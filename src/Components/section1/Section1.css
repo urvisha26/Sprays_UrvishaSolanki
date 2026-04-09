@@ -1,0 +1,206 @@
+/* ========================= */
+/* CONTAINER */
+/* ========================= */
+
+.sec1-container {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 80px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* ========================= */
+/* LEFT */
+/* ========================= */
+
+.sec1-left {
+  flex: 1 1 500px;
+  text-align: left;
+}
+
+.sec1-label {
+  font-size: 14px;
+  color: #444;
+  text-align: left;
+}
+
+.sec1-title {
+  font-size: 50px;
+  font-weight: 700;
+  color: #000;
+  text-align: left;
+}
+
+.sec1-desc {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 520px;
+  margin-bottom: 30px;
+  color: #333;
+  text-align: left;
+}
+
+.sec1-btns {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.sec1-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 40px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* RIGHT */
+/* ========================= */
+
+.sec1-right {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sec1-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.sec1-mainimg {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+
+.sec1-bottom {
+  margin-top: 20px;
+  max-width: 350px;
+  text-align: left;
+}
+
+.sec1-bottom p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #111;
+  text-align: left;
+}
+
+.sec1-show {
+  background: none;
+  border: none;
+  font-weight: 800;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+/* TABLET → 820 x 1180 */
+@media (max-width: 820px) and (min-width: 481px) {
+
+.sec1-container {
+flex-direction: column;
+text-align: center;
+padding: 60px 30px;
+gap: 50px;
+}
+
+.sec1-left {
+text-align: center;
+}
+
+.sec1-title {
+font-size: 40px;
+}
+
+.sec1-desc {
+margin: 0 auto 30px;
+max-width: 600px;
+}
+
+.sec1-btns {
+justify-content: center;
+}
+
+.sec1-right {
+align-items: center;
+}
+
+.sec1-mainimg {
+max-width: 350px;
+}
+
+.sec1-bottom {
+text-align: center;
+}
+}
+
+/* MOBILE → 360 x 740 */
+@media (max-width: 480px) {
+
+.sec1-container {
+flex-direction: column;
+padding: 40px 20px;
+gap: 35px;
+}
+
+.sec1-left {
+text-align: center;
+}
+
+.sec1-label {
+font-size: 12px;
+}
+
+.sec1-title {
+font-size: 28px;
+line-height: 1.2;
+}
+
+.sec1-desc {
+font-size: 14px;
+margin: 0 auto 25px;
+}
+
+.sec1-btns {
+flex-direction: column;
+gap: 12px;
+}
+
+.sec1-btn {
+width: 100%;
+text-align: center;
+}
+
+.sec1-right {
+width: 100%;
+}
+
+.sec1-mainimg {
+max-width: 260px;
+}
+
+.sec1-bottom {
+text-align: center;
+max-width: 100%;
+}
+
+.sec1-bottom p {
+text-align: center;
+}
+}

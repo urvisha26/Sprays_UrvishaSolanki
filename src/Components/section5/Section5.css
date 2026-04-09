@@ -1,0 +1,173 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* ========================= */
+/* SECTION */
+/* ========================= */
+
+.section5{
+  display:grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap:25px;
+  padding:60px;
+  background:#f5f5f5;
+}
+
+/* ========================= */
+/* CARD */
+/* ========================= */
+
+.card5{
+  position:relative;
+  border-radius:20px;
+  overflow:hidden;
+  height:320px;
+}
+
+.card5 img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* OVERLAY */
+
+.card5::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.45);
+}
+
+/* TEXT */
+
+.overlay5{
+  position:absolute;
+  top:30px;
+  left:30px;
+  right:30px;
+  color:white;
+  z-index:2;
+}
+
+.overlay5 h2{
+  font-size:28px;
+  margin-bottom:10px;
+}
+
+.sec5-text{
+  font-size:14px;
+  line-height:1.6;
+  margin-bottom:20px;
+  text-align:left;
+}
+
+/* BUTTON */
+
+.btn5{
+  padding:12px 20px;
+  border-radius:25px;
+  border:none;
+  background:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn5:hover{
+  background:black;
+  color:white;
+}
+
+/* LARGE CARD */
+
+.large5{
+  height:320px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+/* ========================= */
+/* TABLET (820 × 1180) */
+/* ========================= */
+
+@media (max-width: 820px) {
+
+  .section5{
+    grid-template-columns: 1fr 1fr;
+    padding:40px 25px;
+    gap:20px;
+  }
+
+  .card5{
+    height:280px;
+    border-radius:18px;
+  }
+
+  .overlay5{
+    top:25px;
+    left:25px;
+    right:25px;
+  }
+
+  .overlay5 h2{
+    font-size:22px;
+  }
+
+  .sec5-text{
+    font-size:14px;
+  }
+
+  .btn5{
+    padding:10px 18px;
+    font-size:14px;
+  }
+}
+
+
+/* ========================= */
+/* MOBILE (360 × 740) */
+/* ========================= */
+
+@media (max-width: 360px) {
+
+  .section5{
+    grid-template-columns: 1fr;
+    padding:25px 15px;
+    gap:15px;
+  }
+
+  .card5{
+    height:220px;
+    border-radius:15px;
+  }
+
+  .overlay5{
+    top:15px;
+    left:15px;
+    right:15px;
+  }
+
+  .overlay5 h2{
+    font-size:18px;
+  }
+
+  .sec5-text{
+    font-size:12px;
+  }
+
+  .btn5{
+    padding:8px 14px;
+    font-size:12px;
+  }
+}
